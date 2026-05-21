@@ -1,0 +1,5 @@
+{
+  "name": "RoadEye - Sistema de Monitoramento Viário",
+  "description": "Sistema profissional de monitoramento rodoviário e reconhecimento de sinalização usando processamento digital de imagens avançado.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
